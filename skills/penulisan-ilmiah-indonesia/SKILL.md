@@ -1,7 +1,7 @@
 ---
 name: penulisan-ilmiah-indonesia
 description: Tulis karya ilmiah dan proposal Indonesia berbasis bukti.
-version: 0.1.0
+version: 0.2.0
 author: Fahri Zanuar Pradian (Fahrizp24), Hermes Agent
 license: MIT
 platforms: [linux, macos, windows]
@@ -47,13 +47,15 @@ Untuk setiap klaim penting, catat:
 
 `klaim → sumber primer → lokasi halaman/bagian/URL → kutipan atau data pendukung → batasan`
 
-Prioritaskan pedoman resmi, paper asli, dokumentasi resmi, dataset primer, dan hasil pengujian proyek. Hasil pencarian hanya petunjuk sampai halaman sumber dibaca.
+Prioritaskan pedoman resmi, paper asli, dokumentasi resmi, dataset primer, dan hasil pengujian proyek. Hasil pencarian hanya petunjuk sampai halaman sumber dibaca. Saat memetakan studi terdahulu, susun matriks literatur ringkas (`penulis, tahun, metode, data/sampel, hasil terukur, keterbatasan`) agar celah penelitian terlihat objektif sebelum draf ditulis.
 
 ### 3. Susun argumen
 
-Urutan umum karya ilmiah:
+Urutan umum karya ilmiah (bergerak dari luas ke sempit):
 
-`masalah → bukti → celah → tujuan → metode → hasil/target → batasan → implikasi`
+`masalah luas berdata → masalah spesifik → studi terdahulu & celah (gap) → tujuan & metode usulan → hasil/target → batasan → kontribusi/implikasi`
+
+Khusus pada pendahuluan atau latar belakang, pastikan argumen menjawab tiga pertanyaan secara berurutan: apa masalahnya dan mengapa penting, apa yang sudah dicapai serta belum terjawab oleh studi sebelumnya, dan apa pendekatan serta sumbangan yang diberikan penulis.
 
 Urutan umum proposal:
 
@@ -63,7 +65,7 @@ Sesuaikan urutan dengan pedoman resmi. Pedoman dan jawaban panitia mengalahkan p
 
 ### 4. Tulis draf pertama
 
-Mulai dari isi, bukan pembukaan retoris. Setiap paragraf harus menjawab satu fungsi. Gunakan angka hanya jika sumbernya jelas. Nyatakan target sebagai target dan hasil sebagai hasil; jangan menukar keduanya.
+Mulai dari isi, bukan pembukaan retoris. Untuk bagian pendahuluan atau tinjauan, rumuskan kalimat celah (*gap*) dan kalimat tujuan lebih dulu, lalu bangun paragraf lain di sekitarnya agar alur tetap terarah. Setiap paragraf harus menjawab satu gagasan utama secara utuh. Saat merujuk studi terdahulu, sintesis berdasarkan kelompok pendekatan atau metode dengan data dan keterbatasannya, bukan meringkas artikel satu per satu. Gunakan angka hanya jika sumbernya jelas. Nyatakan target sebagai target dan hasil sebagai hasil; jangan menukar keduanya.
 
 ### 5. Audit anti-AI-slop
 
@@ -73,10 +75,11 @@ Hapus atau tulis ulang:
 - kata promosi seperti `revolusioner`, `holistik`, `inovatif` tanpa bukti, `solusi komprehensif`, dan `berkelanjutan` tanpa definisi;
 - rangkaian tiga manfaat yang dibuat-buat;
 - kalimat `tidak hanya ..., tetapi juga ...` jika hubungan logisnya tidak perlu;
-- klaim kabur seperti `para ahli menyatakan` tanpa nama dan sumber;
+- klaim kabur seperti `para ahli menyatakan` tanpa nama dan sumber, atau klaim celah seperti `penelitian tentang hal ini masih sedikit` tanpa bukti pemetaan;
+- tinjauan pustaka yang hanya mendaftar nama penulis satu per satu (`Penulis A meneliti X; Penulis B meneliti Y`) tanpa membandingkan metode, angka hasil, dan kekurangannya;
 - frasa `hal ini menunjukkan pentingnya` tanpa penjelasan mekanisme;
 - pengulangan sinonim untuk istilah yang sama;
-- paragraf penutup yang hanya menyatakan masa depan cerah;
+- paragraf penutup atau pernyataan kontribusi yang hanya normatif (`diharapkan bermanfaat bagi masyarakat` atau masa depan cerah);
 - tanda baca khas AI (lihat bagian berikut);
 - subjudul dan butir daftar yang terlalu seragam;
 - rincian teknis yang tidak membantu keputusan pembaca.
@@ -87,9 +90,13 @@ Ganti dengan subjek yang jelas, tindakan, angka yang bersumber, batasan, dan kon
 
 Periksa:
 
-- setiap tujuan memiliki metode atau indikator;
+- setiap tujuan terukur dan memiliki metode atau indikator;
+- celah penelitian dinyatakan secara eksplisit dan berdasar pada keterbatasan studi terdahulu;
+- metode yang diusulkan terhubung langsung sebagai jawaban atas keterbatasan pada tinjauan pustaka;
+- kontribusi teoretis dan/atau praktis dinyatakan secara spesifik;
 - setiap hasil memiliki metode pengukuran;
-- setiap klaim eksternal memiliki sitasi;
+- setiap klaim eksternal memiliki sitasi, dengan rujukan padat pada bagian konteks masalah dan studi terdahulu;
+- pustaka primer memprioritaskan terbitan mutakhir (umumnya lima tahun terakhir, kecuali teori klasik/seminal atau ketentuan lain dari pedoman);
 - semua sitasi tercantum di daftar pustaka dan sebaliknya;
 - istilah, singkatan, angka, satuan, dan nama produk konsisten;
 - novelty dibedakan dari fitur umum;
@@ -100,6 +107,28 @@ Periksa:
 ### 7. Verifikasi akhir
 
 Baca draf dari awal tanpa konteks proses. Tandai kalimat yang tidak dapat dijawab dengan `siapa, melakukan apa, berdasarkan apa, diukur bagaimana, dan dengan batasan apa`. Periksa dokumen final terhadap pedoman, panjang, format, sitasi, dan placeholder. Simpan daftar perubahan substantif.
+
+## Struktur Pendahuluan
+
+Bagian pendahuluan atau latar belakang mengikuti alur corong dari konteks luas ke fokus spesifik untuk meyakinkan penelaah bahwa masalahnya nyata, mendesak, belum tuntas dijawab riset terdahulu, dan pendekatan yang diajukan memiliki kebaruan yang jelas.
+
+### Lima komponen inti dalam tiga tahap penulisan
+
+1. **Permasalahan utama dan urgensi (konteks luas + masalah spesifik):**
+   - Buka dengan skala masalah secara luas menggunakan data kuantitatif, tren, atau laporan lembaga tepercaya, bukan pernyataan umum.
+   - Kerucutkan langsung ke persoalan spesifik yang diteliti dan jelaskan mengapa persoalan tersebut masih mendesak atau belum terpecahkan.
+2. **Tinjauan studi terdahulu dan analisis celah (*gap analysis*):**
+   - Kelompokkan riset sebelumnya menurut pendekatan atau metode (misalnya pendekatan berbasis aturan, statistik, atau pembelajaran mendalam), lalu sajikan hasil terukur (akurasi, persentase, ukuran sampel) beserta keterbatasannya.
+   - Tutup dengan pernyataan celah secara eksplisit, bukan tersirat. Pilih satu atau dua jenis celah yang benar-benar terbukti dari matriks literatur: metodologis, empiris, teoretis, populasi atau lokasi, waktu/kebaruan data, kontradiksi hasil, praktis, atau variabel.
+3. **Metode usulan, tujuan, dan kontribusi:**
+   - Sebutkan metode atau solusi yang diusulkan, jelaskan alasan pemilihannya untuk menutup keterbatasan pada tahap sebelumnya, dan paparkan gambaran ringkas rancangan data, tahapan, serta evaluasinya (rincian teknis ditaruh di bagian Metode).
+   - Nyatakan tujuan terukur yang langsung menjawab celah serta kontribusi teoretis dan/atau praktis yang konkret.
+
+### Standar kepadatan dan keterhubungan argumen
+
+- **Jembatan *gap* ke metode:** Keterbatasan yang diidentifikasi pada tinjauan pustaka wajib menjadi dasar pemilihan metode usulan; jika keduanya tidak terhubung, perbaiki alur argumen terlebih dahulu.
+- **Kepadatan bukti dan rujukan:** Konteks masalah, permasalahan spesifik, dan studi terdahulu merupakan bagian terpadat sitasi dan data angka. Prioritaskan sumber primer mutakhir (umumnya lima tahun terakhir) di luar landasan klasik.
+- **Keutuhan paragraf:** Jaga agar setiap paragraf membahas satu gagasan utama secara utuh (hindari paragraf terlalu pendek yang argumennya terpotong maupun paragraf pembuka yang bertele-tele; sesuaikan panjang kata per paragraf dengan pedoman jurnal atau institusi).
 
 ## Tanda baca khas AI
 
@@ -121,7 +150,7 @@ Cek cepat: hitung `(`, ` - `, `—`, `:` dan `;` per paragraf. Jika satu jenis m
 - Pilih `karena`, `sehingga`, dan `namun` sesuai hubungan logis; jangan menumpuk konjungsi.
 - Gunakan `adalah` atau `merupakan` bila sudah cukup; hindari konstruksi yang dibuat rumit.
 - Gunakan istilah baku, tetapi jangan memaksakan padanan yang tidak dipakai bidangnya.
-- Hindari kalimat panjang dengan lebih dari satu gagasan utama.
+- Hindari kalimat panjang dengan lebih dari satu gagasan utama; jaga kalimat aktif, lugas, dan ringkas (upayakan di bawah sekitar 25 kata per kalimat bila memungkinkan tanpa mengorbankan kejelasan).
 - Jangan memakai kata `tentunya`, `secara signifikan`, atau `sangat` tanpa dasar.
 - Hindari klaim absolut seperti `100% akurat`, `tanpa risiko`, `pasti`, dan `terbaik`.
 - Pertahankan tingkat formalitas sesuai dokumen dan contoh tulisan pengguna.
@@ -144,6 +173,7 @@ Dokumen dianggap siap ditinjau ketika:
 - pedoman dan format sudah dicocokkan;
 - tidak ada data atau sitasi rekaan;
 - klaim utama memiliki jejak bukti;
+- pendahuluan runtut dari luas ke sempit, memuat celah eksplisit, dan metode usulan terhubung langsung ke keterbatasan studi terdahulu;
 - target dan hasil tidak tertukar;
 - istilah dan nomor sitasi konsisten;
 - audit anti-AI-slop selesai tanpa mengubah fakta;
