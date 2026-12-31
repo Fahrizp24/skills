@@ -1,0 +1,4 @@
+interface:
+  display_name: "Windows C Drive Cleanup"
+  short_description: "Safely analyze, clean, and visualize Windows C: drive space with an offline HTML report."
+  default_prompt: "Analyze my Windows C: drive usage, open the HTML visualization report, and recommend safe cleanup steps without deleting anything until I approve."
