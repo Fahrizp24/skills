@@ -130,7 +130,7 @@ $payload = [PSCustomObject]@{
 }
 
 # Serialize to JSON and neutralize characters that could break out of a <script> block.
-$jsonPayload = $payload | ConvertTo-Json -Depth 12 -Compress
+$jsonPayload = $payload | ConvertTo-Json -Depth 100 -Compress
 $jsonPayload = $jsonPayload.Replace("<", "\u003c").Replace(">", "\u003e").Replace("&", "\u0026")
 
 $htmlTemplate = @'
@@ -817,7 +817,8 @@ $htmlTemplate = @'
   // Folder tree uses iterative DOM construction to tolerate deep directory trees.
   if (scan && scan.FolderTree) {
     const panel = document.getElementById("tab-tree");
-    const legend = el("p", "card-sub", "Green: low-risk cache candidate (review first) · Amber: user/app data · Red: Windows/system path, do not delete manually.");
+    const skipped = Number(scan.FolderTree.SkippedCount) || 0;
+    const legend = el("p", "card-sub", "Green: low-risk cache candidate (review first) · Amber: user/app data · Red: Windows/system path, do not delete manually. " + skipped + " entries skipped (access errors or reparse points). Disk usage may be incomplete.");
     panel.appendChild(legend);
     const treeRoot = el("div", "folder-tree");
     panel.appendChild(treeRoot);

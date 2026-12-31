@@ -28,6 +28,17 @@ npx skills add Fahrizp24/skills --skill penulisan-ilmiah-indonesia
 
 ---
 
+### 3. Windows C: Drive Cleanup (`windows-c-drive-cleanup`)
+Skill untuk audit pemakaian drive Windows secara baca-saja, laporan HTML offline, pohon folder expandable, klasifikasi risiko, dan cleanup yang wajib disetujui.
+
+```bash
+npx skills add Fahrizp24/skills --skill windows-c-drive-cleanup
+```
+
+*Dokumentasi:* [`skills/windows-c-drive-cleanup/SKILL.md`](skills/windows-c-drive-cleanup/SKILL.md)
+
+---
+
 ## License
 
 MIT
